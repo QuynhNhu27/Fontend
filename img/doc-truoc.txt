@@ -1,0 +1,2 @@
+Để ảnh thật của sản phẩm trong thư mục này, tên file theo id (ví dụ: 1.jpg).
+Xem file danh-sach-anh.txt ở thư mục ngoài để biết id của từng sản phẩm.
